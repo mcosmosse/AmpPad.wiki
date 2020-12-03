@@ -9,3 +9,19 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+`username`, `email`, and `session_token` are indexed because they require uniqueness
+
+# Stories
+
+
+# Chapters
+
+
+# Collections
+
+
+# Comments
+
+
+# Votes
+
