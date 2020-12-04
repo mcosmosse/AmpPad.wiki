@@ -17,7 +17,6 @@
 | `id`        | integer   | not null, primary key                       |
 | `title`     | string    | not null                                    |
 | `user_id`   | integer   | not null, indexed                           |
-| `image_url` | string    | not null                                    |
 | `complete`  | boolean   | not null, inclusion: {in: [:true, :false] } |
 
 `user_id` is indexed
