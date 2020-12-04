@@ -29,7 +29,8 @@
 | `user_id`        | integer   | not null, indexed     |
 | `story_id`       | integer   | not null, indexed     |
 | `body`           | text      |                       |
-| `chapter number` | integer   | not null              |
+| `chapter_number` | integer   | not null              |
+| `published`      | boolean   | not null              |
 
 `user_id` and `story_id` are indexed
 
