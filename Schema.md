@@ -65,6 +65,7 @@ Uniqueness on [:collection_id, :story_id] to remove duplicate stories in collect
 
 Indexes on commenter, chapter, and parent commenter
 * note: do I have to put indexes on every single paragraph if I want comments to be available on each paragraph?
+* comments on paragraphs is BONUS MVP
 
 # Votes
 
