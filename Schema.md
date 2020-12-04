@@ -33,6 +33,7 @@
 | `published`      | boolean   | not null              |
 
 `user_id` and `story_id` are indexed
+* store in database formatting thru library
 
 # Collections
 | column name | data type | details               |
