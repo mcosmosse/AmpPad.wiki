@@ -4,7 +4,7 @@
 
 # API Endpoints
 
- `**users**`
+ **`users`**
 
 
  **stories**
