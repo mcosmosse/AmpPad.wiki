@@ -10,7 +10,7 @@
 * * User Show Page
 * * `/users/:id/collections`
 * * * Users Collections
-* * `/users/:id/stories
+* * `/users/:id/stories`
 * * * Users Stories
 * `/story/:story_id`
 * * Story show page
