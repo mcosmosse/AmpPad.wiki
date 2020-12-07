@@ -38,3 +38,6 @@
 ### **`session`**
 * `POST /api/session` -log in
 * `DELETE /api/session` -log out
+
+### **`story_collections`**
+* has no routes
