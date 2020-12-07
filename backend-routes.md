@@ -16,18 +16,24 @@
 
 ### **`chapters`**
 * `GET /api/chapters/:id` -returns the story's chapter
+* `POST /api/chapters` -creates a new chapter within a story
+* `PATCH /api/chapters/:id` -edits a chapter
+* `DELETE /api/chapters/:id` -deletes a chapter
 
 ### **`collections`**
-
-
-### **`story_collections`**
-
+* `GET /api/collections/:id` -returns the collection and its stories
+* `POST /api/collections` -creates a new collection
+* `PATCH /api/collections/:id` -edit a collection's title and remove stories within it
+* `DELETE /api/collections/:id` -deletes the collection
 
 ### **`comments`**
-
+* `POST /api/comments` -creates a comment
+* `PATCH /api/comments/:id` -edits a comment
+* `DELETE /api/comments/:id` -deletes a comment
 
 ### **`votes`**
-
+* `POST /api/votes` -vote on a chapter
+* `DELETE /api/votes` -unvote a chapter
 
 ### **`session`**
 * `POST /api/session` -log in
