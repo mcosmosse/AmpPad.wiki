@@ -1,22 +1,28 @@
-## users
+# HTML
+
+* `GET /` `StaticPagesController#root`
+
+# API Endpoints
+
+ `**users**`
 
 
-## stories
+ **stories**
 
 
-## chapters
+ **chapters**
 
 
-## collections
+ **collections**
 
 
-## story_collections
+ **story_collections**
 
 
-## comments
+ **comments**
 
 
-## votes
+ **votes**
 
 
-## session
+ session
