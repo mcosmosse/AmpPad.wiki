@@ -12,7 +12,7 @@
 * * * Users Collections
 * * `/users/:id/stories
 * * * Users Stories
-*`/story/:story_id`
+* `/story/:story_id`
 * * Story show page
 * * `/story/:story_id/:chapter_number`
 * * * Story Chapter show page
