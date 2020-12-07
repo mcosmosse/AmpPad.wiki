@@ -9,7 +9,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-`username`, `email`, and `session_token` are indexed because they require uniqueness
+** `username` is indexed, `unique: true`
+** `email` is indexed, `unique: true`
+** `session_token` is indexed, `unique: true`
 
 # Stories
 | column name | data type | details                                     |
@@ -19,7 +21,7 @@
 | `user_id`   | integer   | not null, indexed                           |
 | `complete`  | boolean   | not null, inclusion: {in: [:true, :false] } |
 
-`user_id` is indexed
+** `user_id` is indexed, refers to `users`
 
 # Chapters
 | column name      | data type | details               |
@@ -32,8 +34,9 @@
 | `chapter_number` | integer   | not null              |
 | `published`      | boolean   | not null              |
 
-`user_id` and `story_id` are indexed
-* store in database formatting thru library
+**`user_id` is indexed, refers to `users`
+**`story_id` is indexed, refers to `stories`
+** requires text-editing formatting inside body, like bold and italics and new paragraphs
 
 # Collections
 | column name | data type | details               |
@@ -42,7 +45,7 @@
 | `title`     | string    | not null              |
 | `user_id`   | integer   | not null, indexed     |
 
-No indexes needed
+** `user_id` is indexed, refers to `users`
 
 # Story_collections
 | column name     | data type | details               |
@@ -51,7 +54,9 @@ No indexes needed
 | `collection_id` | integer   | not null, indexed     |
 | `story_id`      | integer   | not null, indexed     |
 
-Uniqueness on [:collection_id, :story_id] to remove duplicate stories in collections
+** `collection_id` refers to `collections`
+** `story_id` refers to `stories`
+** Uniqueness on [:collection_id, :story_id] to remove duplicate stories in collections
 
 # Comments
 
@@ -63,9 +68,10 @@ Uniqueness on [:collection_id, :story_id] to remove duplicate stories in collect
 | `parent_comment_id` | integer   | indexed               |
 | `body`              | string    | not null              |
 
-Indexes on commenter, chapter, and parent commenter
-* note: do I have to put indexes on every single paragraph if I want comments to be available on each paragraph?
-* comments on paragraphs is BONUS MVP
+** `commenter_id` refers to `users` 
+** `chapter_id` refers to `chapters`
+** `parent_comment_id` refers to another `comment`
+** comments on paragraphs is BONUS FEATURE
 
 # Votes
 
@@ -77,4 +83,6 @@ Indexes on commenter, chapter, and parent commenter
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-Uniqueness on [:voter_id, :chapter_id] to remove extra votes on a single chapter
+** `voter_id` refers to `users`
+** `chapter_id` refers to `chapters`
+** Uniqueness on [:voter_id, :chapter_id] to remove duplicate votes on a single chapter from the same user
