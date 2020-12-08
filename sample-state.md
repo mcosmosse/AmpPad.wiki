@@ -1,13 +1,28 @@
 ```{
   entities: {
     users: {
-
+      101: {
+        username: "xXx_CoolDude_xXx",
+        email: "cooldudewastaken@zmail.com"
+      }
     },
     stories: {
-
+      100: {
+        title: "The Stranger",
+        userId: "Albert Camus",
+        complete: true
+      }
     },
     chapters: {
-
+      20: {
+        title: "Issac",
+        userId: 12,
+        storyId: 60,
+        body: "Isaac and his mother lived alone in a small house on a hill. Isaac kept to himself, drawing pictures and playing with his toys as his mom watched Christian broadcasts on the television.
+Life was simple, and they were both happy.",
+        chapterNumber: 1,
+        published: false
+      }
     },
     comments: {
       150: {
@@ -32,7 +47,10 @@
       }
     },
     storyCollections: {
-      
+      203: {
+        collectionId: 62,
+        storyId: 100
+      }
     },
     votes: {
        4: {
