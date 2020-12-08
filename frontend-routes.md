@@ -8,13 +8,13 @@
 * * Story Index
 * `/users/:id`
 * * User Show Page
-* * `/users/:id/collections`
-* * * Users Collections
-* * `/users/:id/stories`
-* * * Users Stories
+* `/users/:id/collections`
+* * Users Collections
+* `/users/:id/stories`
+* * Users Stories
 * `/story/:story_id`
 * * Story show page
-* * `/story/:story_id/:chapter_number`
-* * * Story Chapter show page
+* `/story/:story_id/:chapter_number`
+* * Story Chapter show page
 
 
