@@ -40,4 +40,5 @@
 * `DELETE /api/session` -log out
 
 ### **`story_collections`**
-* has no routes
+* `POST /api/story_collections` - adds an entry of a story being added to the collection
+* `DELETE /api/story_collections` - removes a story from a collection
