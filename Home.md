@@ -1,5 +1,7 @@
 Welcome to the AmpPad wiki!
 
+[Link to site](https://amp-pad.herokuapp.com/#/)
+
 * [schema](https://github.com/mcosmosse/AmpPad/wiki/Schema)
 
 * [MVP list](https://github.com/mcosmosse/AmpPad/wiki/MVP-List)
