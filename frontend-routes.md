@@ -16,5 +16,9 @@
 * * Story show page
 * `/story/:story_id/:chapter_number`
 * * Story Chapter show page
+* `/mystories`
+* * Story Index for User
+* `/mystories/:chapter_number/edit`
+* * Chapter Editing Page
 
 
