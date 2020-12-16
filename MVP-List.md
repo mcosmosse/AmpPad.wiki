@@ -15,19 +15,19 @@ AmpPad is a clone of Wattpad, a website where any writer can share stories and s
   * Chapters can be organized into stories
   * Can be published
 
-# 4. Reader comments
+# 5. Reader comments
   * Can be done on the chapter
   * Can be chained on to other comments
   * Displays the date and can be deleted by both the author and the commenter
 
-# 5. Reader collections
+# 6. Reader collections
   * Has a title
   * Can contain multiple stories in them
   * Users can have more than one collection
 
-# 6. Reader Votes
+# 7. Reader Votes
   * A vote can be added on to every chapter in a story
   * Limit of one per chapter
   * Total votes are displayed on each story thumbnail
 
-# 7. Production README
+# 8. Production README
