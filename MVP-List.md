@@ -4,7 +4,13 @@ AmpPad is a clone of Wattpad, a website where any writer can share stories and s
 
 # 2. User authentication: login, sign in, demo user (2 days)
 
-# 3. Chapters/Stories (2 days)
+# 3. Stories (2 days)
+  * Has a story index home page
+  * Has a story show page
+  * Has a chapter show page
+  * Links to go from page to page
+
+# 4. Writing
   * Have a text editing page
   * Chapters can be organized into stories
   * Can be published
